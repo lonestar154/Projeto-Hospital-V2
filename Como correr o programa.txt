@@ -1,0 +1,4 @@
+Primeiro rodar db.py (python db.py)
+Segundo rodar seed.py (python seed.py)
+Terceiro rodar seed_admin.py (caso queira criar um administrador especial)
+Por ultimo… rodar gui.py (python gui.py) e o programa funcionará
